@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "v1.2",
-  "notes": "星瑤衍境 v1.2 更新\n1. 登录页全新视觉升级：冰蓝星空、星轨环绕、雪山云海与半透明虚影角色\n2. 标题立体艺术字 + 呼吸发光，玻璃流光登录按钮\n3. 成就系统：达成可查时间（精确到秒），含神秘隐藏成就\n4. 界面细节优化与体验提升",
+  "versionCode": 4,
+  "versionName": "v1.3",
+  "notes": "星瑤衍境 v1.3 更新\\n1. 登录页专属满屏星空雪山底图，人物完整显示\\n2. 去除副标题与多余文字，画面更简洁\\n3. 星轨环绕与蓝色主题优化",
   "url": "https://github.com/YVMENGXINGYAO/xingyao-yanjing/releases/latest/download/app-release.apk"
 }
